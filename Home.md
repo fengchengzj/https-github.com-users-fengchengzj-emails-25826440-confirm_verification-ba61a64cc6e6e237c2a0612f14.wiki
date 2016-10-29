@@ -2,5 +2,5 @@ Welcome to the https-github.com-users-fengchengzj-emails-25826440-confirm_verifi
 
 
 
-<br>[[信息管理学基础|http://gcsim.tiddlyspace.com]]</br>
+[[信息管理学基础|http://gcsim.tiddlyspace.com]]<br\>
 [[ZJ space|http://fengchenglyzj.tiddlyspace.com]]
